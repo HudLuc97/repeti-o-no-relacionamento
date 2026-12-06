@@ -1,0 +1,6 @@
+{
+  "name": "Hudson Lucas · Psicanalista Integrativo",
+  "description": "Psicoterapia psicanalítica para compreender e transformar padrões que se repetem nos relacionamentos. Atendimento presencial e online com Hudson Lucas (ABP/RJ 10.353).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
